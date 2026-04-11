@@ -1,0 +1,48 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 15c2fe0d43ff10448b8dd8a46c698e27, type: 3}
+  m_Name: ConveyorBelt
+  m_EditorClassIdentifier: 
+  serializationData:
+    SerializedFormat: 2
+    SerializedBytes: 
+    ReferencedUnityObjects:
+    - {fileID: 11400000, guid: 95884efab228371428ebbb36862ae01b, type: 2}
+    - {fileID: 1564575236191707262, guid: b377d6105b219da4197ef147bf05086a, type: 3}
+    SerializedBytesString: 
+    Prefab: {fileID: 0}
+    PrefabModificationsReferencedUnityObjects: []
+    PrefabModifications: []
+    SerializationNodes:
+    - Name: _buildingFactory
+      Entry: 10
+      Data: 0
+    - Name: _buildablePrefab
+      Entry: 10
+      Data: 1
+  <Id>k__BackingField:
+    Part1: 557361280
+    Part2: 1130767477
+    Part3: 2738139317
+    Part4: 644408352
+  _name: Conveyor Belt
+  _price: 10
+  _description: 
+  _prefab: {fileID: 0}
+  _sprite: {fileID: 21300000, guid: 7cddd4b333d249b458a3f2ded488c9bf, type: 3}
+  _canRotate: 1
+  _maxUpgradeLevel: 0
+  _isShopBuildable: 0
+  _isAutomatizationBuildable: 0
+  _baseMiningSpeed: 0
+  _miningSpeedMultiplier: 1
+  _maxItems: 0

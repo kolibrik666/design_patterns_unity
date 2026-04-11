@@ -1,0 +1,48 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 15c2fe0d43ff10448b8dd8a46c698e27, type: 3}
+  m_Name: ShelfShop
+  m_EditorClassIdentifier: 
+  serializationData:
+    SerializedFormat: 2
+    SerializedBytes: 
+    ReferencedUnityObjects:
+    - {fileID: 11400000, guid: 95884efab228371428ebbb36862ae01b, type: 2}
+    - {fileID: 4121524643649224793, guid: 0fcfab3f73ae8e640b79c862c17a7a33, type: 3}
+    SerializedBytesString: 
+    Prefab: {fileID: 0}
+    PrefabModificationsReferencedUnityObjects: []
+    PrefabModifications: []
+    SerializationNodes:
+    - Name: _buildingFactory
+      Entry: 10
+      Data: 0
+    - Name: _buildablePrefab
+      Entry: 10
+      Data: 1
+  <Id>k__BackingField:
+    Part1: 640650349
+    Part2: 1340371871
+    Part3: 3391619738
+    Part4: 3239356724
+  _name: Shelf
+  _price: 100
+  _description: 
+  _prefab: {fileID: 0}
+  _sprite: {fileID: 21300000, guid: 2c076ce7b2911704cbcee7f745eac694, type: 3}
+  _canRotate: 1
+  _maxUpgradeLevel: 1
+  _isShopBuildable: 0
+  _isAutomatizationBuildable: 0
+  _baseMiningSpeed: 0
+  _miningSpeedMultiplier: 1
+  _maxItems: 0

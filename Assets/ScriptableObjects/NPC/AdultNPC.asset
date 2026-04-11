@@ -1,0 +1,26 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 03b0cf36928624341b38b7dfaf8a03c2, type: 3}
+  m_Name: AdultNPC
+  m_EditorClassIdentifier: 
+  _prefab: {fileID: 2827841505004728310, guid: 6925df1fa9a0ae041a7a63c7fad86c3e, type: 3}
+  _flyweightID:
+    Part1: 3789482613
+    Part2: 1177220842
+    Part3: 2021258412
+    Part4: 1972165853
+  _ageGroup: 2
+  _ageMaterial: {fileID: 2100000, guid: 36d00d7557677fa409798394a8b05100, type: 2}
+  _baseSpeed: 3.2
+  _acceleration: 8
+  _angularSpeed: 80
+  _stoppingDistance: 0.02

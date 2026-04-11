@@ -1,0 +1,38 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2edcd36219d1b3f48bb3e2a5f1c6645f, type: 3}
+  m_Name: GameData
+  m_EditorClassIdentifier: 
+  _uiData: {fileID: 11400000, guid: bb98d28b5ad2e7b42adf6037ad0c87c3, type: 2}
+  _buildableRaycastRange: 5
+  _interactionRaycastRange: 2
+  _interactionRayPoint: {x: 0.5, y: 0.5, z: 0}
+  _interactionLayer:
+    serializedVersion: 2
+    m_Bits: 512
+  _interactionHoldingLayer:
+    serializedVersion: 2
+    m_Bits: 512
+  _buildingsFactory: {fileID: 11400000, guid: e92e38d56bd1b20428bcbee636697b5b, type: 2}
+  _buildablesData:
+  - {fileID: 11400000, guid: ad6a3e49d20b6de458788301e31ab631, type: 2}
+  - {fileID: 11400000, guid: 6b6484fb9f5094b4f93271920e31e364, type: 2}
+  - {fileID: 11400000, guid: 8aadf3200261192438ba7789f0ac3d40, type: 2}
+  - {fileID: 11400000, guid: ea4453951b3624c40824be48faaa645a, type: 2}
+  - {fileID: 11400000, guid: ae86e94718d70454ebde2dc7de8c44cd, type: 2}
+  - {fileID: 11400000, guid: ced60910682be4347af06a5a6f48453b, type: 2}
+  - {fileID: 11400000, guid: 3291160e84239b4458d605ebf9d063c2, type: 2}
+  _productsData:
+  - {fileID: 11400000, guid: 2d42225f564db0d4687c1e18015f73b8, type: 2}
+  - {fileID: 11400000, guid: e83e7b642f67870408189d72403d72d1, type: 2}
+  - {fileID: 11400000, guid: 3716d14558435964682913b35b8b6a38, type: 2}
+  - {fileID: 11400000, guid: a5fac69672db17146b1ff7e310805e04, type: 2}

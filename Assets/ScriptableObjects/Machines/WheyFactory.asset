@@ -1,0 +1,20 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 67c72afc0a9fcf7408139ba76146ebef, type: 3}
+  m_Name: WheyFactory
+  m_EditorClassIdentifier: 
+  _outputProduct: {fileID: 11400000, guid: e83e7b642f67870408189d72403d72d1, type: 2}
+  _inputProducts:
+  - {fileID: 11400000, guid: 2d42225f564db0d4687c1e18015f73b8, type: 2}
+  - {fileID: 11400000, guid: a5fac69672db17146b1ff7e310805e04, type: 2}
+  _productionTime: 3
+  _maxQueueSize: 2

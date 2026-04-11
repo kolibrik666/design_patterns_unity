@@ -1,0 +1,28 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3b6eda18cacd4a39b0f6ec9e82b632d8, type: 3}
+  m_Name: MilkRawProductData
+  m_EditorClassIdentifier: 
+  _prefab: {fileID: 5983025250748174193, guid: a85a97b04c9000841b5c65d2dc2d2dd2, type: 3}
+  _flyweightID:
+    Part1: 3270922093
+    Part2: 1085662798
+    Part3: 3286979238
+    Part4: 4049529002
+  _name: Raw Milk
+  _price: 500
+  _description: 
+  _sprite: {fileID: 21300000, guid: ecafefc7cf361524abd484474623dd63, type: 3}
+  _size: {x: 0.2, y: 0.2, z: 0.2}
+  _spacingX: 0.04
+  _spacingZ: 0.03
+  _maxStackSize: 16

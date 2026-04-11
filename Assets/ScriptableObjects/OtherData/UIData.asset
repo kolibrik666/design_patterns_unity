@@ -1,0 +1,18 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 82983049a37448c2951db981b6cff522, type: 3}
+  m_Name: UIData
+  m_EditorClassIdentifier: 
+  _dot: {fileID: -2413806693520163455, guid: 9d9f13f9809384646b259a92fa47ea6f, type: 3}
+  _canInteractDot: {fileID: 3625043607559282579, guid: 9b26d708401d3224f90ef6e3a7f2d8aa, type: 3}
+  _wrenchDot: {fileID: -2413806693520163455, guid: 9d9f13f9809384646b259a92fa47ea6f, type: 3}
+  _handDot: {fileID: 3625043607559282579, guid: 9b26d708401d3224f90ef6e3a7f2d8aa, type: 3}
