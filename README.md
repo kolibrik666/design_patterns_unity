@@ -46,6 +46,28 @@ This is where **Composite** and **Command** work together. The container hierarc
 
 Another important decision was how to represent customers. In `LiveMode`, a customer has an active scene object. In `SimMode`, the simulation can advance that customer's state after the visual object returns to the pool.
 
+### Strategy in the save system
+
+Saving a game involves two independent decisions. **Where does the save go?** The manager delegates storage to `IDataService`. **How is the game state represented?** The file service delegates conversion to `ISerializer`.
+
+The game uses **local files and JSON**. The diagram also shows how cloud storage, PlayerPrefs, XML or binary serialization could fit into the design. These alternatives are extension examples.
+
+<p align="center">
+  <img src="./diplomovka_strategy.drawio.png" width="650" alt="Strategy pattern in the save system showing IDataService and ISerializer">
+</p>
+
+<p align="center">
+  <em>Figure 1. UML class diagram showing the Strategy pattern in the game's data persistence and serialization system.</em>
+</p>
+
+The manager selects both strategies in `Awake()` with a single line.
+
+```csharp
+_dataService = new FileDataService(new JsonSerializer());
+```
+
+For example, adding XML support would require a new `ISerializer` implementation. The file service would still read and write files in the same way, and gameplay code would keep calling `Save` and `Load`. Reading existing JSON saves would still require the JSON serializer or a migration step.
+
 ## Performance findings
 
 I captured three workloads in the Unity Editor with **Unity Profiler** and compared them in **Profile Analyzer**. Lower times are better.
@@ -56,9 +78,7 @@ I captured three workloads in the Unity Editor with **Unity Profiler** and compa
 | Large factory · 281 conveyors, 61 factories, 13 storage modules | ~180 | 15.25 ms | 16.11 ms | 7.81 ms |
 | Separate flyweight stress test | ~820 | 6.31 ms | 6.52 ms | 2.61 ms |
 
-**Median frame time increased by 1.94 ms (14.6%)** between the small and large factories. The third scene had the most active flyweights and the shortest frame time. It also lacked the expensive NPC search operations seen in the factory captures.
-
-These measurements compare different workloads in the Editor. They include profiling overhead and cannot isolate the speedup from any one pattern or predict standalone build performance.
+**Median frame time increased by 1.94 ms (14.6%)** between the small and large factories. The third scene had the most active flyweights and the shortest frame time. It also lacked the expensive NPC search operations seen in the factory captures. These measurements compare different workloads in the Editor. They include profiling overhead and cannot isolate the speedup from any one pattern or predict standalone build performance.
 
 ### What I would optimize next
 
@@ -85,6 +105,4 @@ git clone https://github.com/kolibrik666/design_patterns_unity.git
 
 **Alex Pavlišin** · Master's thesis in Applied Informatics · Constantine the Philosopher University in Nitra · 2026  
 *Využitie návrhových vzorov v Unity* (*Applying Design Patterns in Unity*)  
-Supervisor: RNDr. Ján Skalka, PhD.
-
-For the full design rationale, see Chapter 3 (requirements and methodology), Section 4.1 (implementation) and Section 4.3, Table 1 (performance measurements).
+Supervisor: RNDr. Ján Skalka, PhD. For the full design rationale, see Chapter 3 (requirements and methodology), Section 4.1 (implementation) and Section 4.3, Table 1 (performance measurements).
