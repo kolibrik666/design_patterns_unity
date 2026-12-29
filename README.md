@@ -1,4 +1,4 @@
-# meatGrinderrr | Factory automation in Unity
+# design_patterns_unity | Factory automation in Unity
 
 Build a production line, move goods along conveyors, and stock shelves for AI customers. I built this first-person 3D game for my master's thesis to explore how design patterns hold up when several systems have to work together in a running simulation.
 
