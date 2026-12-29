@@ -53,7 +53,7 @@ Saving a game involves two independent decisions. **Where does the save go?** Th
 The game uses **local files and JSON**. The diagram also shows how cloud storage, PlayerPrefs, XML or binary serialization could fit into the design. These alternatives are extension examples.
 
 <p align="center">
-  <img src="./diplomovka_strategy.drawio.png" width="650" alt="Strategy pattern in the save system showing IDataService and ISerializer">
+  <img src="./strategy_pattern.png" width="650" alt="Strategy pattern in the save system showing IDataService and ISerializer">
 </p>
 
 <p align="center">
